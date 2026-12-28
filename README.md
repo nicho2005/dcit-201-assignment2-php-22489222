@@ -16,7 +16,7 @@ GitHub Repository
 
 Repository Name: dcit201-assignment2-php-22489222
 
-Repository Link: [Insert your public GitHub repository link here]
+Repository Link: [https://github.com/nicho2005/dcit201-assignment2-php-22489222]
 
 ⸻
 
